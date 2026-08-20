@@ -1,0 +1,10 @@
+=======SHOPPING BILL=======
+Customer Name :Midhun
+Customer ID   :201
+------------------------------
+Product Name  :Coffee Powder
+Product ID    :104
+Price         :50
+Quantity      :2
+Total amount  : Rs100
+=================================
